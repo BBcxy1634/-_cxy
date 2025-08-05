@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>跨境电商邮件生成器</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>跨境电商邮件生成器</h1>
+            <p class="subtitle">快速创建专业邮件模板，提升客户沟通效率 - 支持美国、英国、日本和加拿大市场</p>
+            <div class="country-flags">
+                <div class="flag">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30' width='60' height='30'%3E%3CclipPath id='a'%3E%3Cpath d='M0 0v30h60V0z'/%3E%3C/clipPath%3E%3CclipPath id='b'%3E%3Cpath d='M30 15h30v15zv15H0zH0V0zV0h30z'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23a)'%3E%3Cpath d='M0 0v30h60V0z' fill='%23000'/%3E%3Cpath d='M0 0L60 30M60 0L0 30' stroke='%23bd0034' stroke-width='6'/%3E%3Cpath d='M0 0l60 30m0-30L0 30' stroke='%23fff' stroke-width='4'/%3E%3Cpath d='M30 0v30M0 15h60' stroke='%23fff' stroke-width='10'/%3E%3Cpath d='M30 0v30M0 15h60' stroke='%23bd0034' stroke-width='6'/%3E%3C/g%3E%3C/svg%3E" alt="英国国旗">
+                </div>
+                <div class="flag">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30' width='60' height='30'%3E%3Cpath d='M0 0h60v30H0z' fill='%23fff'/%3E%3Cpath d='M0 0h60v3H0zm0 6h60v3H0zm0 6h60v3H0zm0 6h60v3H0zm0 6h60v3H0zm0 6h60v3H0z' fill='%23d52b1e'/%3E%3Cpath d='M0 0h24v18H0z' fill='%23000247'/%3E%3Cpath d='M5 0h3v8H0v3h8V5h3v3h3V5h3v3h8V8h-3V0h-3v5h-3V0h-3v5H8V0H5zm3 8V5h3v3H8z' fill='%23fff'/%3E%3Cpath d='M5 5h3v3H5zm9 0h3v3h-3z' fill='%23d52b1e'/%3E%3C/svg%3E" alt="美国国旗">
+                </div>
+                <div class="flag">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30' width='60' height='30'%3E%3Cpath d='M0 0h60v30H0z' fill='%23fff'/%3E%3Ccircle cx='30' cy='15' r='8' fill='%23bc002d'/%3E%3C/svg%3E" alt="日本国旗">
+                </div>
+                <div class="flag">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30' width='60' height='30'%3E%3Cpath d='M0 0h60v30H0z' fill='%23fff'/%3E%3Cpath d='M0 0h30v30H0z' fill='%23d52b1e'/%3E%3Cpath d='M36 6l-4 2-2 4 2 4 4 2 4-2 2-4-2-4-4-2z' fill='%23fff'/%3E%3Cpath d='M40 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0z' fill='%23d52b1e'/%3E%3C/svg%3E" alt="加拿大国旗">
+                </div>
+            </div>
+        </header>
+        
+        <div class="instructions">
+            <h3>使用说明</h3>
+            <ul>
+                <li>选择邮件模板类型和国家/地区</li>
+                <li>填写必要的客户信息和订单信息</li>
+                <li>点击"生成邮件"按钮创建模板</li>
+                <li>复制生成的邮件内容并发送给您的客户</li>
+            </ul>
+        </div>
+        
+        <div class="main-content">
+            <div class="form-section">
+                <h2 class="section-title">邮件设置</h2>
+                
+                <div class="form-group">
+                    <label for="template-type">邮件模板类型</label>
+                    <select id="template-type">
+                        <option value="feedback">1. 索取反馈模板</option>
+                        <option value="remove_feedback">2. 移除负面反馈模板</option>
+                        <option value="order_followup">3. 下单回访模板</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="country">国家/地区</label>
+                    <select id="country">
+                        <option value="us">美国</option>
+                        <option value="uk">英国</option>
+                        <option value="jp">日本</option>
+                        <option value="ca">加拿大</option>
+                    </select>
+                </div>
+                
+                <h2 class="section-title">客户信息</h2>
+                
+                <div class="form-group">
+                    <label for="username">用户名</label>
+                    <input type="text" id="username" placeholder="输入客户用户名">
+                </div>
+                
+                <div class="form-group">
+                    <label for="product-name">产品名称</label>
+                    <input type="text" id="product-name" placeholder="输入产品名称">
+                </div>
+                
+                <div class="form-group">
+                    <label for="order-id">订单号</label>
+                    <input type="text" id="order-id" placeholder="输入订单号">
+                </div>
+                
+                <div class="form-group">
+                    <label for="shop-name">店铺名称</label>
+                    <input type="text" id="shop-name" placeholder="输入您的店铺名称">
+                </div>
+                
+                <div class="form-group">
+                    <label for="link">链接</label>
+                    <input type="text" id="link" placeholder="输入相关链接">
+                </div>
+                
+                
+                
+                <button class="btn btn-generate" onclick="generateEmail()">
+                    生成邮件
+                </button>
+            </div>
+            
+            <div class="preview-section">
+                <h2 class="section-title">邮件预览</h2>
+                <div class="template-info">
+                    <h4>模板说明</h4>
+                    <p id="template-description">选择模板类型后，这里会显示模板的使用说明和注意事项。</p>
+                </div>
+                <div class="email-preview" id="email-preview">
+                    邮件模板将在这里显示...
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>跨境电商邮件生成器 © 2025 | 专为电商卖家设计</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+        
+    
+</body>
+</html>
